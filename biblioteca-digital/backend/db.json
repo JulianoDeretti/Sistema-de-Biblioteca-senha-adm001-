@@ -1,0 +1,54 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "titulo": "One Piece",
+      "autor": "Oda",
+      "estoque": 49,
+      "imagem": "https://static.wikia.nocookie.net/onepiece/images/8/87/One_Piece_Anime_Logo.png/revision/latest?cb=20250813211750&path-prefix=pt"
+    },
+    {
+      "id": 2,
+      "titulo": "jujutsu",
+      "autor": "logan",
+      "estoque": 83,
+      "imagem": "https://via.placeholder.com/150x200?text=Sem+Imagem"
+    },
+    {
+      "id": 3,
+      "titulo": "power ragers",
+      "autor": "Oda",
+      "estoque": 456,
+      "imagem": "https://static.wikia.nocookie.net/onepiece/images/8/87/One_Piece_Anime_Logo.png/revision/latest?cb=20250813211750&path-prefix=pt"
+    }
+  ],
+  "rentals": [],
+  "history": [
+    {
+      "id": 1,
+      "livroId": 1,
+      "livroTitulo": "One Piece",
+      "livroAutor": "Oda",
+      "status": "lendo",
+      "dataAluguel": "2026-01-29T19:17:48.873Z",
+      "dataDevolucao": "2026-01-29T19:18:06.963Z"
+    },
+    {
+      "id": 2,
+      "livroId": 2,
+      "livroTitulo": "jujutsu",
+      "livroAutor": "logan",
+      "status": "concluído",
+      "dataAluguel": "2026-01-29T19:18:51.745Z",
+      "dataDevolucao": "2026-01-29T19:19:03.651Z"
+    }
+  ],
+  "readBooks": [
+    {
+      "id": 1,
+      "nome": "one piece",
+      "autor": "oda",
+      "dataAdicao": "2026-01-29T19:17:08.207Z"
+    }
+  ]
+}
